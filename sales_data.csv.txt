@@ -1,0 +1,11 @@
+order_id,category,region,sales,profit,date
+101,Electronics,North,50000,8000,2026-04-01
+102,Clothing,South,15000,3000,2026-04-02
+103,Furniture,West,20000,4000,2026-04-03
+104,Electronics,East,45000,7000,2026-04-04
+105,Clothing,North,12000,2000,2026-04-05
+106,Furniture,South,25000,5000,2026-04-06
+107,Electronics,West,55000,9000,2026-04-07
+108,Clothing,East,18000,3500,2026-04-08
+109,Furniture,North,22000,4500,2026-04-09
+110,Electronics,South,60000,10000,2026-04-10
